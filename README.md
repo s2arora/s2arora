@@ -1,16 +1,16 @@
 # 박효미 · Data Scientist
 
-**데이터 사이언티스트 (경력 5년 10개월)**
-LLM·AI 에이전트로 업무를 자동화하고, Python·SQL로 데이터 파이프라인을 만듭니다.
+**데이터 사이언티스트 (경력 5년 10개월)**<br>
+LLM·AI 에이전트로 업무를 자동화하고, Python·SQL로 데이터 파이프라인을 만듭니다.<br>
 바이오인포매틱스에서 출발해 제조·SCM, 콘텐츠, 개인 금융 앱까지, 손으로 하던 일을 시스템으로 바꾸는 일을 해 왔습니다.
 
 ---
 
 ## 🛠 Tech Stack
-**Data / ML** Python (Pandas, NumPy, scikit-learn, LightGBM, Prophet, MLflow) · R · SQL · BigQuery
-**AI** Claude Code · Gemini · 프롬프트 엔지니어링 · RAG (AutoRAG)
-**BI** Tableau · Power BI · Google Analytics 4
-**Infra / Automation** AWS (EC2, S3, Lambda) · Git · Linux · Google Apps Script · C# · PowerShell · VBA · Selenium · Playwright
+- **Data / ML** — Python (Pandas, NumPy, scikit-learn, LightGBM, Prophet, MLflow) · R · SQL · BigQuery
+- **AI** — Claude Code · Gemini · 프롬프트 엔지니어링 · RAG (AutoRAG)
+- **BI** — Tableau · Power BI · Google Analytics 4
+- **Infra / Automation** — AWS (EC2, S3, Lambda) · Git · Linux · Google Apps Script · C# · PowerShell · VBA · Selenium · Playwright
 
 ---
 
