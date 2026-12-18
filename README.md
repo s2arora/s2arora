@@ -19,7 +19,7 @@ LLM·AI 에이전트로 업무를 자동화하고, Python·SQL로 데이터 파�
 | 프로젝트 | 내용 | 결과 |
 |---|---|---|
 | **멈칫 가계부** (2026, 개인) | 결제 캡처·카드 문자를 AI가 읽어 기록하고 "오늘 쓸 수 있는 돈"을 보여 주는 가계부 PWA | 자동 테스트 151개, 출시 준비 중 |
-| [**SnapSpend**](https://github.com/s2arora/snapspend) (2026) | 결제 문자·캡처를 지출 기록으로. 기기 안 AI(Gemini Nano) + 클라우드 AI 하이브리드 | Google #BuildHybridAI 해커톤 |
+| **SnapSpend** (2026) | 결제 문자·캡처를 지출 기록으로. 기기 안 AI(Gemini Nano) + 클라우드 AI 하이브리드 | Google #BuildHybridAI 해커톤 |
 | [**카드 혜택 RAG 시험**](https://github.com/s2arora/card-benefit-rag-test) (2026) | 카드사 공식 PDF를 AutoRAG Agent로 색인해 검색 정답률 측정 | 10문항 중 1위 적중 9개 |
 | **학교도서관 신간 등록·주문 자동화** (2026) | Python·JS 브라우저 자동화 + Claude Code | 9개 학교 1,541종 등록, 청구기호 중복 0건 |
 | **스마트 스위치 음성 제어 복구** (2026) | 서버 종료된 스위치를 Python 단일 서비스(OAuth 2.0·웹훅)로 복구 | 응답 수 초 → 약 1초 |
